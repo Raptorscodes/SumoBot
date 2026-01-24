@@ -25,3 +25,6 @@ A small autonomous robot designed for sumo competitions
 ### Algorithm
 - The match starts, the bot goes in a straight line, when the color sensors on the bottom of the robot reads white, indicating the edge of the arena, the bot reverses hard till the centre of the arena and turns around, continuing in a staright line.
 - When the ultrasonic sensor on the front of the robot detects the enemy, the bot speeds up to ram the enemy out of the arena.
+
+https://github.com/user-attachments/assets/f1d6bae3-4c0c-4439-b5e5-f93dfd7d24ad
+Tournament Finals 1
